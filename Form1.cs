@@ -1,34 +1,64 @@
-using DevExpress.XtraEditors;
+using Syncfusion.WinForms.Controls;
 using System.Drawing.Drawing2D;
-
 
 namespace General_Layout
 {
     public partial class Form1 : Form
     {
-        private SimpleButton simpleButton;
+        private SfButton gradientButton;
+
         public Form1()
         {
             InitializeComponent();
-            InitializesimpleButton();
-            //pictureVerification.Image = Image.FromFile("C:\\Users\\adm\\Desktop\\UploadImg.jpg");
-            //pictureMoneyJar.Image = Image.FromFile("C:\\Users\\adm\\Desktop\\MoneyJar.jpg");
+            InitializeGradientButton();
+        }
+
+        private void InitializeGradientButton()
+        {
+            // Create and initialize the SfButton
+            gradientButton = new SfButton
+            {
+                Text = "Groceries",
+                Location = new Point(34, 128),
+                Size = new Size(109, 39),
+            };
+
+            gradientButton.Paint += GroceriesButton_Paint;
+
+            // Attach the click event handler
+            gradientButton.Click += GroceriesButton_Click;
+
+            // Add the button to the form
+            this.Controls.Add(gradientButton);
+        }
+
+        private void GroceriesButton_Paint(object sender, PaintEventArgs e)
+        {
+            Color startColor = Color.Blue;
+            Color endColor = Color.Purple;
+
+            // Cast the sender to SfButton and get its ClientRectangle
+            SfButton button = sender as SfButton;
+            if (button != null)
+            {
+                // Create a LinearGradientBrush for the button's background
+                using (LinearGradientBrush brush = new LinearGradientBrush(button.ClientRectangle, startColor, endColor, LinearGradientMode.Vertical))
+                {
+                    e.Graphics.FillRectangle(brush, button.ClientRectangle);
+                }
+
+                // Draw the button text
+                TextRenderer.DrawText(e.Graphics, button.Text, button.Font, button.ClientRectangle, Color.White, TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter);
+            }
+
+
         }
 
 
-        protected override void OnPaint(PaintEventArgs e)
+        private void GroceriesButton_Click(object sender, EventArgs e)
         {
-            base.OnPaint(e);
-
-            Color startColor = Color.Blue;//top color
-            Color endColor = Color.Purple;//bottom color
-
-            Rectangle rect = this.ClientRectangle;
-
-            using (LinearGradientBrush brush = new LinearGradientBrush(rect, startColor, endColor, LinearGradientMode.Vertical))
-            {
-                e.Graphics.FillRectangle(brush, rect);
-            }
+            GroceriesForm groceriesForm = new GroceriesForm();
+            groceriesForm.ShowDialog();
         }
 
         private void btnCleaning_Click(object sender, EventArgs e)
@@ -96,44 +126,6 @@ namespace General_Layout
 
         private void Form1_Load(object sender, EventArgs e)
         {
-
-        }
-
-        private void InitializesimpleButton()
-        {
-            // Create and initialize the SfButton
-            simpleButton = new SimpleButton
-
-            {
-                Text = "Groceries",
-                Location = new Point(34, 128),
-                Size = new Size(109, 39)
-            };
-
-            // Set gradient colors and style
-            ChangeGroceriesButton_Gradient(simpleButton);
-
-            // Add button to the form
-            this.Controls.Add(simpleButton);
-        }
-
-        private void ChangeGroceriesButton_Gradient(SimpleButton simpleButton)
-        {
-            simpleButton.Appearance.BackColor = Color.Yellow;
-            simpleButton.Appearance.GradientMode = System.Drawing.Drawing2D.LinearGradientMode.Vertical;
-            simpleButton.Appearance.BackColor2 = Color.Beige;
-
-        }
-
-        private void btnGroceries_Click(object sender, EventArgs e)
-        {
-            GroceriesForm groceriesForm = new GroceriesForm();
-            //SfButton Groceries_button = new SfButton();
-            groceriesForm.ShowDialog();
-
-
-
-
 
         }
     }

@@ -44,7 +44,6 @@ namespace General_Layout
             lblSWAST = new Label();
             btnComplaint = new Button();
             pictureUser = new PictureBox();
-            sfbtnGroceries = new Syncfusion.WinForms.Controls.SfButton();
             ((System.ComponentModel.ISupportInitialize)pictureVerification).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureMoneyJar).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureUser).BeginInit();
@@ -189,28 +188,12 @@ namespace General_Layout
             pictureUser.TabStop = false;
             pictureUser.Click += pictureUser_Click;
             // 
-            // sfbtnGroceries
-            // 
-            sfbtnGroceries.BackColor = Color.FromArgb(192, 192, 0);
-            sfbtnGroceries.Font = new Font("Segoe UI Semibold", 9F);
-            sfbtnGroceries.ForeColor = Color.Black;
-            sfbtnGroceries.Location = new Point(34, 128);
-            sfbtnGroceries.Name = "sfbtnGroceries";
-            sfbtnGroceries.Size = new Size(109, 39);
-            sfbtnGroceries.Style.BackColor = Color.FromArgb(192, 192, 0);
-            sfbtnGroceries.Style.ForeColor = Color.Black;
-            sfbtnGroceries.TabIndex = 13;
-            sfbtnGroceries.Text = "Groceries";
-            sfbtnGroceries.UseVisualStyleBackColor = false;
-            sfbtnGroceries.Click += sfbtnGroceries_Click;
-            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Navy;
             ClientSize = new Size(1027, 609);
-            Controls.Add(sfbtnGroceries);
             Controls.Add(pictureUser);
             Controls.Add(btnComplaint);
             Controls.Add(lblSWAST);
@@ -233,10 +216,10 @@ namespace General_Layout
             PerformLayout();
         }
 
-        private void sfbtnGroceries_Click(object sender, EventArgs e)
-        {
-            
-        }
+        //private void sfbtnGroceries_Click(object sender, EventArgs e)
+        //{
+
+        //}
 
         #endregion
         private Button btnCleaning;
@@ -252,6 +235,5 @@ namespace General_Layout
         private Label lblSWAST;
         private Button btnComplaint;
         private PictureBox pictureUser;
-        private Syncfusion.WinForms.Controls.SfButton sfbtnGroceries;
     }
 }
