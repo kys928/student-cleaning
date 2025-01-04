@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\adm\\source\\repos\\General Layout\\General Layout.csproj": {}
+    "C:\\Users\\adm\\student-cleaning\\General Layout.csproj": {}
   },
   "projects": {
-    "C:\\Users\\adm\\source\\repos\\General Layout\\General Layout.csproj": {
+    "C:\\Users\\adm\\student-cleaning\\General Layout.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\adm\\source\\repos\\General Layout\\General Layout.csproj",
+        "projectUniqueName": "C:\\Users\\adm\\student-cleaning\\General Layout.csproj",
         "projectName": "General Layout",
-        "projectPath": "C:\\Users\\adm\\source\\repos\\General Layout\\General Layout.csproj",
+        "projectPath": "C:\\Users\\adm\\student-cleaning\\General Layout.csproj",
         "packagesPath": "C:\\Users\\adm\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\adm\\source\\repos\\General Layout\\obj\\",
+        "outputPath": "C:\\Users\\adm\\student-cleaning\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files\\DevExpress 24.1\\Components\\Offline Packages",

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Gj2osLjXen8=",
+  "dgSpecHash": "t5v87afjzpg=",
   "success": true,
-  "projectFilePath": "C:\\Users\\adm\\source\\repos\\General Layout\\General Layout.csproj",
+  "projectFilePath": "C:\\Users\\adm\\student-cleaning\\General Layout.csproj",
   "expectedPackageFiles": [
     "C:\\Program Files\\DevExpress 24.1\\Components\\Offline Packages\\devexpress.data\\24.1.7\\devexpress.data.24.1.7.nupkg.sha512",
     "C:\\Program Files\\DevExpress 24.1\\Components\\Offline Packages\\devexpress.data.desktop\\24.1.7\\devexpress.data.desktop.24.1.7.nupkg.sha512",
