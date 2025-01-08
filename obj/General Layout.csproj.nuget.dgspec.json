@@ -1,25 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\adm\\source\\repos\\General Layout\\General Layout.csproj": {}
+    "C:\\Users\\Marco\\student-cleaning\\General Layout.csproj": {}
   },
   "projects": {
-    "C:\\Users\\adm\\source\\repos\\General Layout\\General Layout.csproj": {
+    "C:\\Users\\Marco\\student-cleaning\\General Layout.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\adm\\source\\repos\\General Layout\\General Layout.csproj",
+        "projectUniqueName": "C:\\Users\\Marco\\student-cleaning\\General Layout.csproj",
         "projectName": "General Layout",
-        "projectPath": "C:\\Users\\adm\\source\\repos\\General Layout\\General Layout.csproj",
-        "packagesPath": "C:\\Users\\adm\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\adm\\source\\repos\\General Layout\\obj\\",
+        "projectPath": "C:\\Users\\Marco\\student-cleaning\\General Layout.csproj",
+        "packagesPath": "C:\\Users\\Marco\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Marco\\student-cleaning\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
-          "C:\\Program Files\\DevExpress 24.1\\Components\\Offline Packages",
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\adm\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 24.1.config",
+          "C:\\Users\\Marco\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -28,7 +26,6 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\DevExpress 24.1\\Components\\System\\Components\\Packages": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -52,10 +49,6 @@
         "net8.0-windows7.0": {
           "targetAlias": "net8.0-windows",
           "dependencies": {
-            "DevExpress.Win": {
-              "target": "Package",
-              "version": "[24.1.7, )"
-            },
             "Syncfusion.Core.WinForms": {
               "target": "Package",
               "version": "[27.2.5, )"
@@ -76,7 +69,7 @@
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             },
-            "Microsoft.WindowsDesktop.App": {
+            "Microsoft.WindowsDesktop.App.WindowsForms": {
               "privateAssets": "none"
             }
           },

@@ -31,88 +31,28 @@ namespace General_Layout
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
-            btnCleaning = new Button();
-            btnGarbage = new Button();
-            btnParties = new Button();
-            btnCalendar = new Button();
-            btnSignin = new Button();
             pictureVerification = new PictureBox();
             openFileDialog1 = new OpenFileDialog();
             pictureMoneyJar = new PictureBox();
-            btnAccept = new Button();
-            btnDecline = new Button();
             lblSWAST = new Label();
-            btnComplaint = new Button();
             pictureUser = new PictureBox();
-            sfbtnGroceries = new Syncfusion.WinForms.Controls.SfButton();
+            label1 = new Label();
+            label2 = new Label();
+            label3 = new Label();
             ((System.ComponentModel.ISupportInitialize)pictureVerification).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureMoneyJar).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureUser).BeginInit();
             SuspendLayout();
             // 
-            // btnCleaning
-            // 
-            btnCleaning.BackColor = Color.DeepPink;
-            btnCleaning.Location = new Point(199, 128);
-            btnCleaning.Name = "btnCleaning";
-            btnCleaning.Size = new Size(112, 34);
-            btnCleaning.TabIndex = 1;
-            btnCleaning.Text = "Cleaning";
-            btnCleaning.UseVisualStyleBackColor = false;
-            btnCleaning.Click += btnCleaning_Click;
-            // 
-            // btnGarbage
-            // 
-            btnGarbage.BackColor = Color.SlateBlue;
-            btnGarbage.Location = new Point(368, 128);
-            btnGarbage.Name = "btnGarbage";
-            btnGarbage.Size = new Size(112, 34);
-            btnGarbage.TabIndex = 2;
-            btnGarbage.Text = "Garbage";
-            btnGarbage.UseVisualStyleBackColor = false;
-            btnGarbage.Click += btnGarbage_Click;
-            // 
-            // btnParties
-            // 
-            btnParties.BackColor = Color.MediumOrchid;
-            btnParties.Location = new Point(540, 128);
-            btnParties.Name = "btnParties";
-            btnParties.Size = new Size(112, 34);
-            btnParties.TabIndex = 3;
-            btnParties.Text = "Parties";
-            btnParties.UseVisualStyleBackColor = false;
-            btnParties.Click += btnParties_Click;
-            // 
-            // btnCalendar
-            // 
-            btnCalendar.BackColor = Color.Pink;
-            btnCalendar.Location = new Point(698, 128);
-            btnCalendar.Name = "btnCalendar";
-            btnCalendar.Size = new Size(154, 34);
-            btnCalendar.TabIndex = 4;
-            btnCalendar.Text = "Calendar";
-            btnCalendar.UseVisualStyleBackColor = false;
-            btnCalendar.Click += btnCalendar_Click;
-            // 
-            // btnSignin
-            // 
-            btnSignin.BackColor = Color.Violet;
-            btnSignin.Location = new Point(819, 24);
-            btnSignin.Name = "btnSignin";
-            btnSignin.Size = new Size(123, 42);
-            btnSignin.TabIndex = 5;
-            btnSignin.Text = "Sign in";
-            btnSignin.UseVisualStyleBackColor = false;
-            btnSignin.Click += btnLogin_Click;
-            // 
             // pictureVerification
             // 
-            pictureVerification.BorderStyle = BorderStyle.Fixed3D;
+            pictureVerification.BackColor = Color.Transparent;
             pictureVerification.Cursor = Cursors.Hand;
             pictureVerification.Image = (Image)resources.GetObject("pictureVerification.Image");
-            pictureVerification.Location = new Point(626, 206);
+            pictureVerification.Location = new Point(1141, 632);
+            pictureVerification.Margin = new Padding(2);
             pictureVerification.Name = "pictureVerification";
-            pictureVerification.Size = new Size(358, 297);
+            pictureVerification.Size = new Size(507, 451);
             pictureVerification.SizeMode = PictureBoxSizeMode.CenterImage;
             pictureVerification.TabIndex = 6;
             pictureVerification.TabStop = false;
@@ -124,105 +64,94 @@ namespace General_Layout
             // 
             // pictureMoneyJar
             // 
+            pictureMoneyJar.BackColor = Color.Transparent;
             pictureMoneyJar.Cursor = Cursors.Hand;
             pictureMoneyJar.Image = (Image)resources.GetObject("pictureMoneyJar.Image");
-            pictureMoneyJar.Location = new Point(93, 216);
+            pictureMoneyJar.Location = new Point(342, 658);
+            pictureMoneyJar.Margin = new Padding(2);
             pictureMoneyJar.Name = "pictureMoneyJar";
-            pictureMoneyJar.Size = new Size(303, 345);
+            pictureMoneyJar.Size = new Size(361, 451);
             pictureMoneyJar.SizeMode = PictureBoxSizeMode.CenterImage;
             pictureMoneyJar.TabIndex = 7;
             pictureMoneyJar.TabStop = false;
             pictureMoneyJar.Click += pictureMoneyJar_Click;
             // 
-            // btnAccept
-            // 
-            btnAccept.BackColor = Color.GreenYellow;
-            btnAccept.Location = new Point(649, 527);
-            btnAccept.Name = "btnAccept";
-            btnAccept.Size = new Size(130, 34);
-            btnAccept.TabIndex = 8;
-            btnAccept.Text = "Accept";
-            btnAccept.UseVisualStyleBackColor = false;
-            btnAccept.Click += btnAccept_Click;
-            // 
-            // btnDecline
-            // 
-            btnDecline.BackColor = Color.Crimson;
-            btnDecline.Location = new Point(836, 527);
-            btnDecline.Name = "btnDecline";
-            btnDecline.Size = new Size(132, 34);
-            btnDecline.TabIndex = 9;
-            btnDecline.Text = "Decline";
-            btnDecline.UseVisualStyleBackColor = false;
-            btnDecline.Click += btnDecline_Click;
-            // 
             // lblSWAST
             // 
             lblSWAST.AutoSize = true;
-            lblSWAST.BackColor = Color.LightSalmon;
-            lblSWAST.Font = new Font("Snap ITC", 20F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lblSWAST.Location = new Point(34, 35);
+            lblSWAST.BackColor = Color.Transparent;
+            lblSWAST.Font = new Font("Snap ITC", 48F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblSWAST.ForeColor = Color.Purple;
+            lblSWAST.Location = new Point(106, 129);
+            lblSWAST.Margin = new Padding(2, 0, 2, 0);
             lblSWAST.Name = "lblSWAST";
-            lblSWAST.Size = new Size(194, 51);
+            lblSWAST.Size = new Size(388, 103);
             lblSWAST.TabIndex = 10;
             lblSWAST.Text = "SWAST";
-            // 
-            // btnComplaint
-            // 
-            btnComplaint.BackColor = Color.Fuchsia;
-            btnComplaint.BackgroundImageLayout = ImageLayout.None;
-            btnComplaint.Location = new Point(891, 128);
-            btnComplaint.Name = "btnComplaint";
-            btnComplaint.Size = new Size(124, 34);
-            btnComplaint.TabIndex = 11;
-            btnComplaint.Text = "Complaint";
-            btnComplaint.UseVisualStyleBackColor = false;
-            btnComplaint.Click += btnComplaint_Click;
+            lblSWAST.Click += lblSWAST_Click;
             // 
             // pictureUser
             // 
+            pictureUser.BackColor = Color.Transparent;
             pictureUser.Image = (Image)resources.GetObject("pictureUser.Image");
-            pictureUser.Location = new Point(962, 24);
+            pictureUser.Location = new Point(1725, 110);
+            pictureUser.Margin = new Padding(2);
             pictureUser.Name = "pictureUser";
-            pictureUser.Size = new Size(53, 52);
+            pictureUser.Size = new Size(108, 108);
             pictureUser.TabIndex = 12;
             pictureUser.TabStop = false;
             pictureUser.Click += pictureUser_Click;
             // 
-            // sfbtnGroceries
+            // label1
             // 
-            sfbtnGroceries.BackColor = Color.FromArgb(192, 192, 0);
-            sfbtnGroceries.Font = new Font("Segoe UI Semibold", 9F);
-            sfbtnGroceries.ForeColor = Color.Black;
-            sfbtnGroceries.Location = new Point(34, 128);
-            sfbtnGroceries.Name = "sfbtnGroceries";
-            sfbtnGroceries.Size = new Size(109, 39);
-            sfbtnGroceries.Style.BackColor = Color.FromArgb(192, 192, 0);
-            sfbtnGroceries.Style.ForeColor = Color.Black;
-            sfbtnGroceries.TabIndex = 13;
-            sfbtnGroceries.Text = "Groceries";
-            sfbtnGroceries.UseVisualStyleBackColor = false;
-            sfbtnGroceries.Click += sfbtnGroceries_Click;
+            label1.AutoSize = true;
+            label1.BackColor = Color.Transparent;
+            label1.Font = new Font("Snap ITC", 30F);
+            label1.ForeColor = Color.DarkOrchid;
+            label1.Location = new Point(872, 285);
+            label1.Name = "label1";
+            label1.Size = new Size(191, 64);
+            label1.TabIndex = 13;
+            label1.Text = "Tasks";
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.BackColor = Color.Transparent;
+            label2.Font = new Font("Snap ITC", 30F);
+            label2.ForeColor = Color.Orchid;
+            label2.Location = new Point(357, 592);
+            label2.Name = "label2";
+            label2.Size = new Size(333, 64);
+            label2.TabIndex = 14;
+            label2.Text = "Money Jar";
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.BackColor = Color.Transparent;
+            label3.Font = new Font("Snap ITC", 30F);
+            label3.ForeColor = Color.Orchid;
+            label3.Location = new Point(1110, 592);
+            label3.Name = "label3";
+            label3.Size = new Size(565, 64);
+            label3.TabIndex = 15;
+            label3.Text = "Photo Verification";
             // 
             // Form1
             // 
-            AutoScaleDimensions = new SizeF(10F, 25F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Navy;
-            ClientSize = new Size(1027, 609);
-            Controls.Add(sfbtnGroceries);
+            ClientSize = new Size(1924, 1175);
+            Controls.Add(label3);
+            Controls.Add(label2);
+            Controls.Add(label1);
             Controls.Add(pictureUser);
-            Controls.Add(btnComplaint);
             Controls.Add(lblSWAST);
-            Controls.Add(btnDecline);
-            Controls.Add(btnAccept);
             Controls.Add(pictureMoneyJar);
             Controls.Add(pictureVerification);
-            Controls.Add(btnSignin);
-            Controls.Add(btnCalendar);
-            Controls.Add(btnParties);
-            Controls.Add(btnGarbage);
-            Controls.Add(btnCleaning);
+            Margin = new Padding(2);
             Name = "Form1";
             Text = "SWAST";
             Load += Form1_Load;
@@ -238,20 +167,14 @@ namespace General_Layout
             
         }
 
-        #endregion
-        private Button btnCleaning;
-        private Button btnGarbage;
-        private Button btnParties;
-        private Button btnCalendar;
-        private Button btnSignin;
+#endregion
         private PictureBox pictureVerification;
         private OpenFileDialog openFileDialog1;
         private PictureBox pictureMoneyJar;
-        private Button btnAccept;
-        private Button btnDecline;
         private Label lblSWAST;
-        private Button btnComplaint;
         private PictureBox pictureUser;
-        private Syncfusion.WinForms.Controls.SfButton sfbtnGroceries;
+        private Label label1;
+        private Label label2;
+        private Label label3;
     }
 }

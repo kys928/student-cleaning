@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.Drawing.Drawing2D;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -17,12 +18,42 @@ namespace General_Layout
             InitializeComponent();
         }
 
+        protected override void OnPaint(PaintEventArgs e)
+        {
+            base.OnPaint(e);
+
+            // Define gradient colors
+            Color startColor = Color.Aqua;
+            Color endColor = Color.Green;
+
+            // Create a LinearGradientBrush for the form background
+            using (LinearGradientBrush brush = new LinearGradientBrush(this.ClientRectangle, startColor, endColor, LinearGradientMode.Vertical))
+            {
+                e.Graphics.FillRectangle(brush, this.ClientRectangle);
+            }
+
+            if (textBox1 != null)
+            {
+                Rectangle borderRectangle = new Rectangle(textBox1.Location.X - 1, textBox1.Location.Y - 1,
+                                                          textBox1.Width + 2, textBox1.Height + 2);
+                using (Pen borderPen = new Pen(Color.Black, 3)) // Customize border color and thickness
+                {
+                    e.Graphics.DrawRectangle(borderPen, borderRectangle);
+                }
+            }
+        }
+
         private void dateTimePicker1_ValueChanged(object sender, EventArgs e)
         {
 
         }
 
         private void lblParty_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void PartyForm_Load(object sender, EventArgs e)
         {
 
         }

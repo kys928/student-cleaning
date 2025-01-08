@@ -1,0 +1,419 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Marco\\student-cleaning\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\marco\\student-cleaning\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\marco\\student-cleaning\\useraccountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:useraccountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\marco\\student-cleaning\\useraccountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:useraccountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\marco\\student-cleaning\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\marco\\student-cleaning\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\marco\\student-cleaning\\complaintform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:complaintform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\marco\\student-cleaning\\moneyjarform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:moneyjarform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\marco\\student-cleaning\\moneyjarform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:moneyjarform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\marco\\student-cleaning\\calendarform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:calendarform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\marco\\student-cleaning\\calendarform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:calendarform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\marco\\student-cleaning\\complaintform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:complaintform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\marco\\student-cleaning\\partyform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:partyform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\marco\\student-cleaning\\partyform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:partyform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\marco\\student-cleaning\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\marco\\student-cleaning\\garbageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:garbageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\marco\\student-cleaning\\cleaningform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:cleaningform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\marco\\student-cleaning\\groceriesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:groceriesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\marco\\student-cleaning\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|C:\\Users\\Marco\\student-cleaning\\form1.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:form1.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\marco\\student-cleaning\\general layout.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:general layout.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\marco\\student-cleaning\\garbageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:garbageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\marco\\student-cleaning\\cleaningform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:cleaningform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\marco\\student-cleaning\\groceriesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:groceriesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 29,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserAccountForm.cs",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\UserAccountForm.cs",
+              "RelativeDocumentMoniker": "UserAccountForm.cs",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\UserAccountForm.cs",
+              "RelativeToolTip": "UserAccountForm.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAA4wBcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T18:42:52.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserAccountForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\UserAccountForm.cs",
+              "RelativeDocumentMoniker": "UserAccountForm.cs",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\UserAccountForm.cs [Design]",
+              "RelativeToolTip": "UserAccountForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T18:40:10.284Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\LoginForm.cs",
+              "RelativeToolTip": "LoginForm.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABgAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T18:27:14.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\LoginForm.cs [Design]",
+              "RelativeToolTip": "LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T18:16:21.925Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MoneyJarForm.cs",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\MoneyJarForm.cs",
+              "RelativeDocumentMoniker": "MoneyJarForm.cs",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\MoneyJarForm.cs",
+              "RelativeToolTip": "MoneyJarForm.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAAABkAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T18:03:38.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MoneyJarForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\MoneyJarForm.cs",
+              "RelativeDocumentMoniker": "MoneyJarForm.cs",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\MoneyJarForm.cs [Design]",
+              "RelativeToolTip": "MoneyJarForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T18:02:30.713Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ComplaintForm.cs",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\ComplaintForm.cs",
+              "RelativeDocumentMoniker": "ComplaintForm.cs",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\ComplaintForm.cs",
+              "RelativeToolTip": "ComplaintForm.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAADgvyAAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T15:02:06.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CalendarForm.cs",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\CalendarForm.cs",
+              "RelativeDocumentMoniker": "CalendarForm.cs",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\CalendarForm.cs",
+              "RelativeToolTip": "CalendarForm.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAmwCEAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T14:57:11.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CalendarForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\CalendarForm.cs",
+              "RelativeDocumentMoniker": "CalendarForm.cs",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\CalendarForm.cs [Design]",
+              "RelativeToolTip": "CalendarForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T14:56:49.337Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PartyForm.cs",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\PartyForm.cs",
+              "RelativeDocumentMoniker": "PartyForm.cs",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\PartyForm.cs",
+              "RelativeToolTip": "PartyForm.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAIA1wBwAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T14:54:54.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GarbageForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\GarbageForm.cs",
+              "RelativeDocumentMoniker": "GarbageForm.cs",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\GarbageForm.cs [Design]",
+              "RelativeToolTip": "GarbageForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T15:52:07.27Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ComplaintForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\ComplaintForm.cs",
+              "RelativeDocumentMoniker": "ComplaintForm.cs",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\ComplaintForm.cs [Design]",
+              "RelativeToolTip": "ComplaintForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T15:02:04.055Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PartyForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\PartyForm.cs",
+              "RelativeDocumentMoniker": "PartyForm.cs",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\PartyForm.cs [Design]",
+              "RelativeToolTip": "PartyForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T14:54:52.425Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GarbageForm.cs",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\GarbageForm.cs",
+              "RelativeDocumentMoniker": "GarbageForm.cs",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\GarbageForm.cs",
+              "RelativeToolTip": "GarbageForm.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAArwCAAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T13:05:57.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CleaningForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\CleaningForm.cs",
+              "RelativeDocumentMoniker": "CleaningForm.cs",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\CleaningForm.cs [Design]",
+              "RelativeToolTip": "CleaningForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T13:03:21.135Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CleaningForm.cs",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\CleaningForm.cs",
+              "RelativeDocumentMoniker": "CleaningForm.cs",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\CleaningForm.cs",
+              "RelativeToolTip": "CleaningForm.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAowCkAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T13:03:24.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GroceriesForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\GroceriesForm.cs",
+              "RelativeDocumentMoniker": "GroceriesForm.cs",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\GroceriesForm.cs [Design]",
+              "RelativeToolTip": "GroceriesForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T12:52:54.971Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GroceriesForm.cs",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\GroceriesForm.cs",
+              "RelativeDocumentMoniker": "GroceriesForm.cs",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\GroceriesForm.cs",
+              "RelativeToolTip": "GroceriesForm.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAQwCoAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T12:52:59.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AQIAAPcAAAAAAAAAAADwvzcBAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T17:42:49.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "General Layout.csproj",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\General Layout.csproj",
+              "RelativeDocumentMoniker": "General Layout.csproj",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\General Layout.csproj",
+              "RelativeToolTip": "General Layout.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-01-06T16:50:18.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\Form1.resx",
+              "RelativeDocumentMoniker": "Form1.resx",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\Form1.resx",
+              "RelativeToolTip": "Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-01-06T13:07:31.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T13:07:27.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Marco\\student-cleaning\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Marco\\student-cleaning\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T13:06:37.911Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
