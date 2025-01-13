@@ -86,6 +86,7 @@ C:\Users\adm\source\repos\General Layout\bin\Debug\net8.0-windows\ru\System.Serv
 C:\Users\adm\source\repos\General Layout\bin\Debug\net8.0-windows\tr\System.ServiceModel.Primitives.resources.dll
 C:\Users\adm\source\repos\General Layout\bin\Debug\net8.0-windows\zh-Hans\System.ServiceModel.Primitives.resources.dll
 C:\Users\adm\source\repos\General Layout\bin\Debug\net8.0-windows\zh-Hant\System.ServiceModel.Primitives.resources.dll
+<<<<<<< HEAD
 C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\General Layout.exe
 C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\General Layout.deps.json
 C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\General Layout.runtimeconfig.json
@@ -174,3 +175,144 @@ C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\refint\General Layout.dll
 C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General Layout.pdb
 C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General Layout.genruntimeconfig.cache
 C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\ref\General Layout.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Google.Apis.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Google.Apis.Auth.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Google.Apis.Core.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\System.Management.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\runtimes\win\lib\net7.0\System.Management.dll
+=======
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General Layout.dll
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\refint\General Layout.dll
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General Layout.pdb
+C:\Users\Marco\student-cleaning\bin\Debug\net8.0-windows\General Layout.exe
+C:\Users\Marco\student-cleaning\bin\Debug\net8.0-windows\General Layout.deps.json
+C:\Users\Marco\student-cleaning\bin\Debug\net8.0-windows\General Layout.runtimeconfig.json
+C:\Users\Marco\student-cleaning\bin\Debug\net8.0-windows\General Layout.dll
+C:\Users\Marco\student-cleaning\bin\Debug\net8.0-windows\General Layout.pdb
+C:\Users\Marco\student-cleaning\bin\Debug\net8.0-windows\Syncfusion.Core.WinForms.dll
+C:\Users\Marco\student-cleaning\bin\Debug\net8.0-windows\Syncfusion.Licensing.dll
+C:\Users\Marco\student-cleaning\bin\Debug\net8.0-windows\Syncfusion.Shared.Base.dll
+C:\Users\Marco\student-cleaning\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\Marco\student-cleaning\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\Marco\student-cleaning\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\Marco\student-cleaning\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\Marco\student-cleaning\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General Layout.csproj.AssemblyReference.cache
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General_Layout.CalendarForm.resources
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General_Layout.CleaningForm.resources
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General_Layout.ComplaintForm.resources
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General_Layout.Form1.resources
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General_Layout.GarbageForm.resources
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General_Layout.GroceriesForm.resources
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General_Layout.LoginForm.resources
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General_Layout.MoneyJarForm.resources
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General_Layout.PartyForm.resources
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General_Layout.PasswordForm.resources
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General_Layout.Properties.Resources.resources
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General_Layout.UserAccountForm.resources
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General Layout.csproj.GenerateResource.cache
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General Layout.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General Layout.AssemblyInfoInputs.cache
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General Layout.AssemblyInfo.cs
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General Layout.csproj.CoreCompileInputs.cache
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General .9ACB7EE3.Up2Date
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General Layout.genruntimeconfig.cache
+C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\ref\General Layout.dll
+>>>>>>> 23c8d0b852a6b993a49884a6918bc7d087386860
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Google.Apis.PeopleService.v1.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Runtime.Caching.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Antiforgery.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Authentication.Abstractions.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Authentication.Core.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Authorization.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Authorization.Policy.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cors.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.DataProtection.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Html.Abstractions.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Extensions.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Features.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Localization.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Abstractions.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Core.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Cors.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Localization.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Razor.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Razor.Extensions.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.RazorPages.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Razor.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Razor.Runtime.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Routing.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Routing.Abstractions.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.AspNetCore.WebUtilities.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.DotNet.PlatformAbstractions.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Composite.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Extensions.Localization.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Extensions.Localization.Abstractions.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Extensions.WebEncoders.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Net.Http.Headers.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Newtonsoft.Json.Bson.dll

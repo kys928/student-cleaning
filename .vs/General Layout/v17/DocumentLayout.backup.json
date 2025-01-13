@@ -3,8 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\adm\\student-cleaning\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\adm\\student-cleaning\\googleauth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:googleauth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\adm\\student-cleaning\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\adm\\student-cleaning\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\adm\\student-cleaning\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -13,6 +21,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|C:\\Users\\adm\\student-cleaning\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|c:\\users\\adm\\student-cleaning\\general layout.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C7C3E989-76B2-49CA-94D5-5F65C8BAEEC9}|General Layout.csproj|solutionrelative:general layout.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,12 +34,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 8,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
@@ -53,41 +61,84 @@
               "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\adm\\student-cleaning\\Form1.cs",
-              "RelativeDocumentMoniker": "Form1.cs",
-              "ToolTip": "C:\\Users\\adm\\student-cleaning\\Form1.cs",
-              "RelativeToolTip": "Form1.cs",
-              "ViewState": "AgIAADUAAAAAAAAAAAAgwD8AAABCAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "Email.cs",
+              "DocumentMoniker": "C:\\Users\\adm\\student-cleaning\\Email.cs",
+              "RelativeDocumentMoniker": "Email.cs",
+              "ToolTip": "C:\\Users\\adm\\student-cleaning\\Email.cs",
+              "RelativeToolTip": "Email.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABUAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-12T20:22:49.548Z",
+              "WhenOpened": "2025-01-13T00:35:43.403Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "GoogleAuth.cs",
+              "DocumentMoniker": "C:\\Users\\adm\\student-cleaning\\GoogleAuth.cs",
+              "RelativeDocumentMoniker": "GoogleAuth.cs",
+              "ToolTip": "C:\\Users\\adm\\student-cleaning\\GoogleAuth.cs",
+              "RelativeToolTip": "GoogleAuth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-12T01:48:34.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Form1.Designer.cs",
               "DocumentMoniker": "C:\\Users\\adm\\student-cleaning\\Form1.Designer.cs",
               "RelativeDocumentMoniker": "Form1.Designer.cs",
               "ToolTip": "C:\\Users\\adm\\student-cleaning\\Form1.Designer.cs",
               "RelativeToolTip": "Form1.Designer.cs",
-              "ViewState": "AgIAAL0AAAAAAAAAAAAswL4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAAAK0AAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-12T20:22:31.178Z",
+              "WhenOpened": "2025-01-12T01:41:00.268Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\adm\\student-cleaning\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\adm\\student-cleaning\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAANEAAAAAAAAAAAAowN4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T06:33:22.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "General Layout.csproj",
+              "DocumentMoniker": "C:\\Users\\adm\\student-cleaning\\General Layout.csproj",
+              "RelativeDocumentMoniker": "General Layout.csproj",
+              "ToolTip": "C:\\Users\\adm\\student-cleaning\\General Layout.csproj",
+              "RelativeToolTip": "General Layout.csproj",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAuwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-01-09T06:28:54.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\adm\\student-cleaning\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
               "ToolTip": "C:\\Users\\adm\\student-cleaning\\Form1.cs [Design]",
               "RelativeToolTip": "Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-12T20:22:05.027Z",
+              "WhenOpened": "2025-01-12T01:40:50.593Z",
               "EditorCaption": " [Design]"
             }
           ]
