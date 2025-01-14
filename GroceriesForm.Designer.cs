@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            dateTimePicker1 = new DateTimePicker();
+            GroceriesDatePicker = new DateTimePicker();
             textBox1 = new TextBox();
             lblDescription = new Label();
             btnSubmit = new Button();
@@ -36,24 +36,24 @@
             label1 = new Label();
             SuspendLayout();
             // 
-            // dateTimePicker1
+            // GroceriesDatePicker
             // 
-            dateTimePicker1.Location = new Point(325, 125);
-            dateTimePicker1.Margin = new Padding(2);
-            dateTimePicker1.Name = "dateTimePicker1";
-            dateTimePicker1.Size = new Size(258, 27);
-            dateTimePicker1.TabIndex = 0;
-            dateTimePicker1.ValueChanged += dateTimePicker1_ValueChanged;
+            GroceriesDatePicker.Location = new Point(406, 156);
+            GroceriesDatePicker.Margin = new Padding(2);
+            GroceriesDatePicker.Name = "GroceriesDatePicker";
+            GroceriesDatePicker.Size = new Size(322, 31);
+            GroceriesDatePicker.TabIndex = 0;
+            GroceriesDatePicker.ValueChanged += dateTimePicker1_ValueChanged;
             // 
             // textBox1
             // 
             textBox1.BackColor = Color.Cornsilk;
             textBox1.BorderStyle = BorderStyle.FixedSingle;
-            textBox1.Location = new Point(18, 51);
+            textBox1.Location = new Point(22, 64);
             textBox1.Margin = new Padding(2);
             textBox1.Multiline = true;
             textBox1.Name = "textBox1";
-            textBox1.Size = new Size(299, 288);
+            textBox1.Size = new Size(373, 360);
             textBox1.TabIndex = 1;
             textBox1.TextChanged += textBox1_TextChanged;
             // 
@@ -63,10 +63,10 @@
             lblDescription.BackColor = Color.Transparent;
             lblDescription.Font = new Font("Snap ITC", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
             lblDescription.ForeColor = Color.Snow;
-            lblDescription.Location = new Point(18, 25);
+            lblDescription.Location = new Point(22, 31);
             lblDescription.Margin = new Padding(2, 0, 2, 0);
             lblDescription.Name = "lblDescription";
-            lblDescription.Size = new Size(142, 24);
+            lblDescription.Size = new Size(176, 29);
             lblDescription.TabIndex = 2;
             lblDescription.Text = "Description: ";
             // 
@@ -75,10 +75,10 @@
             btnSubmit.BackColor = Color.MediumBlue;
             btnSubmit.Font = new Font("Snap ITC", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnSubmit.ForeColor = Color.Snow;
-            btnSubmit.Location = new Point(474, 260);
+            btnSubmit.Location = new Point(592, 325);
             btnSubmit.Margin = new Padding(2);
             btnSubmit.Name = "btnSubmit";
-            btnSubmit.Size = new Size(109, 41);
+            btnSubmit.Size = new Size(136, 51);
             btnSubmit.TabIndex = 3;
             btnSubmit.Text = "Submit";
             btnSubmit.UseVisualStyleBackColor = false;
@@ -88,10 +88,10 @@
             btnCancel.BackColor = Color.MediumBlue;
             btnCancel.Font = new Font("Snap ITC", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnCancel.ForeColor = Color.Snow;
-            btnCancel.Location = new Point(335, 260);
+            btnCancel.Location = new Point(419, 325);
             btnCancel.Margin = new Padding(2);
             btnCancel.Name = "btnCancel";
-            btnCancel.Size = new Size(111, 41);
+            btnCancel.Size = new Size(139, 51);
             btnCancel.TabIndex = 4;
             btnCancel.Text = "Cancel";
             btnCancel.UseVisualStyleBackColor = false;
@@ -103,25 +103,26 @@
             label1.BackColor = Color.Transparent;
             label1.Font = new Font("Snap ITC", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.Snow;
-            label1.Location = new Point(377, 71);
+            label1.Location = new Point(471, 89);
+            label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
-            label1.Size = new Size(161, 27);
+            label1.Size = new Size(192, 31);
             label1.TabIndex = 5;
             label1.Text = "Date of Task";
             label1.Click += label1_Click;
             // 
             // GroceriesForm
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.DarkTurquoise;
-            ClientSize = new Size(594, 367);
+            ClientSize = new Size(742, 459);
             Controls.Add(label1);
             Controls.Add(btnCancel);
             Controls.Add(btnSubmit);
             Controls.Add(lblDescription);
             Controls.Add(textBox1);
-            Controls.Add(dateTimePicker1);
+            Controls.Add(GroceriesDatePicker);
             Margin = new Padding(2);
             Name = "GroceriesForm";
             Text = "Form2";
@@ -132,7 +133,7 @@
 
         #endregion
 
-        private DateTimePicker dateTimePicker1;
+        private DateTimePicker GroceriesDatePicker;
         private TextBox textBox1;
         private Label lblDescription;
         private Button btnSubmit;

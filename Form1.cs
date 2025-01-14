@@ -5,6 +5,7 @@ namespace General_Layout
 {
     public partial class Form1 : Form
     {
+        private TaskManager taskManager;
         private SfButton gradientButton;
         private SfButton cleaningButton;
         private SfButton garbageButton;
@@ -14,11 +15,29 @@ namespace General_Layout
         private SfButton acceptButton;
         private SfButton declineButton;
         private SfButton signinButton;
+        private List<User> users;
 
         public Form1()
         {
             InitializeComponent();
+            SaveDataCalender saveData = new SaveDataCalender("C:/Users/ARENAWATER/OneDrive/Desktop/GeneralCalendar.md");
+
+            InitializeUsers();
+
+            taskManager = new TaskManager(new MonthCalendar(), saveData);
+            taskManager.LoadTasks();
+
             InitializeGradientButton();
+        }
+        private void InitializeUsers()
+        {
+            // Create a list of users
+            users = new List<User>
+            {
+                new User("1", "Alice", "alice@example.com"),
+                new User("2", "Bob", "bob@example.com"),
+                new User("3", "Charlie", "charlie@example.com")
+            };
         }
 
         Panel backgroundPanel = new Panel
@@ -82,9 +101,8 @@ namespace General_Layout
             };
 
             garbageButton.Font = new Font(garbageButton.Font.FontFamily, 14, FontStyle.Bold);
-
-            garbageButton.Paint += GarbageButton_Paint;
-            garbageButton.Click += GarbageButton_Click;
+            garbageButton.Click += GarbageButton_Click; // Attach event
+            this.Controls.Add(garbageButton);
 
             this.Controls.Add(garbageButton);
 
@@ -176,6 +194,7 @@ namespace General_Layout
 
         private void CleaningButton_Paint(object? sender, PaintEventArgs e)
         {
+           
             Color startColor = Color.Red;
             Color endColor = Color.Yellow;
 
@@ -244,6 +263,7 @@ namespace General_Layout
 
         private void CalenderButton_Paint(object sender, PaintEventArgs e)
         {
+            
             Color startColor = Color.Red;
             Color endColor = Color.DeepSkyBlue;
 
@@ -330,14 +350,14 @@ namespace General_Layout
 
         private void CleaningButton_Click(object sender, EventArgs e)
         {
-            CleaningForm cleaningForm = new CleaningForm();
-            cleaningForm.ShowDialog();
+            CleaningForm cleaningForm = new CleaningForm(taskManager, users);
+            cleaningForm.Show();
         }
 
         private void GarbageButton_Click(object sender, EventArgs e)
         {
-            GarbageForm garbageForm = new GarbageForm();
-            garbageForm.ShowDialog();
+           GarbageForm garbageForm = new GarbageForm(taskManager, users);
+            garbageForm.Show();
         }
 
         private void PartiesButton_Click(object sender, EventArgs e)
@@ -348,7 +368,7 @@ namespace General_Layout
 
         private void CalenderButton_Click(object sender, EventArgs e)
         {
-            CalendarForm calendarForm = new CalendarForm();
+            CalendarForm calendarForm = new CalendarForm(taskManager);
             calendarForm.ShowDialog();
         }
 

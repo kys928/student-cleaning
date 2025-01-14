@@ -123,3 +123,40 @@ C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General Layout.csproj.C
 C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General .9ACB7EE3.Up2Date
 C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General Layout.genruntimeconfig.cache
 C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\ref\General Layout.dll
+C:\Users\ARENAWATER\student-cleaning\bin\Debug\net8.0-windows\General Layout.exe
+C:\Users\ARENAWATER\student-cleaning\bin\Debug\net8.0-windows\General Layout.deps.json
+C:\Users\ARENAWATER\student-cleaning\bin\Debug\net8.0-windows\General Layout.runtimeconfig.json
+C:\Users\ARENAWATER\student-cleaning\bin\Debug\net8.0-windows\General Layout.dll
+C:\Users\ARENAWATER\student-cleaning\bin\Debug\net8.0-windows\General Layout.pdb
+C:\Users\ARENAWATER\student-cleaning\bin\Debug\net8.0-windows\Syncfusion.Core.WinForms.dll
+C:\Users\ARENAWATER\student-cleaning\bin\Debug\net8.0-windows\Syncfusion.Licensing.dll
+C:\Users\ARENAWATER\student-cleaning\bin\Debug\net8.0-windows\Syncfusion.Shared.Base.dll
+C:\Users\ARENAWATER\student-cleaning\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\ARENAWATER\student-cleaning\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\ARENAWATER\student-cleaning\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\ARENAWATER\student-cleaning\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\ARENAWATER\student-cleaning\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\General Layout.csproj.AssemblyReference.cache
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\General_Layout.CalendarForm.resources
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\General_Layout.CleaningForm.resources
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\General_Layout.ComplaintForm.resources
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\General_Layout.Form1.resources
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\General_Layout.GarbageForm.resources
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\General_Layout.GroceriesForm.resources
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\General_Layout.LoginForm.resources
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\General_Layout.MoneyJarForm.resources
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\General_Layout.PartyForm.resources
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\General_Layout.PasswordForm.resources
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\General_Layout.Properties.Resources.resources
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\General_Layout.UserAccountForm.resources
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\General Layout.csproj.GenerateResource.cache
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\General Layout.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\General Layout.AssemblyInfoInputs.cache
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\General Layout.AssemblyInfo.cs
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\General Layout.csproj.CoreCompileInputs.cache
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\General .9ACB7EE3.Up2Date
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\General Layout.dll
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\refint\General Layout.dll
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\General Layout.pdb
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\General Layout.genruntimeconfig.cache
+C:\Users\ARENAWATER\student-cleaning\obj\Debug\net8.0-windows\ref\General Layout.dll

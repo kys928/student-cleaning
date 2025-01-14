@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Marco\\student-cleaning\\General Layout.csproj": {}
+    "C:\\Users\\ARENAWATER\\student-cleaning\\General Layout.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Marco\\student-cleaning\\General Layout.csproj": {
+    "C:\\Users\\ARENAWATER\\student-cleaning\\General Layout.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Marco\\student-cleaning\\General Layout.csproj",
+        "projectUniqueName": "C:\\Users\\ARENAWATER\\student-cleaning\\General Layout.csproj",
         "projectName": "General Layout",
-        "projectPath": "C:\\Users\\Marco\\student-cleaning\\General Layout.csproj",
-        "packagesPath": "C:\\Users\\Marco\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Marco\\student-cleaning\\obj\\",
+        "projectPath": "C:\\Users\\ARENAWATER\\student-cleaning\\General Layout.csproj",
+        "packagesPath": "C:\\Users\\ARENAWATER\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ARENAWATER\\student-cleaning\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Marco\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\ARENAWATER\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -25,8 +25,7 @@
           "net8.0-windows"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "https://api.nuget.org/v3/index.json": {}
+          "https://nuget.org/api/v2": {}
         },
         "frameworks": {
           "net8.0-windows7.0": {

@@ -13,9 +13,16 @@ namespace General_Layout
 {
     public partial class GarbageForm : Form
     {
-        public GarbageForm()
+        private TaskManager taskManager;
+        private List<User> users;
+        public GarbageForm(TaskManager taskManager, List<User> users)
         {
             InitializeComponent();
+            this.taskManager = taskManager;
+            this.users = users;
+            garbageCB.DataSource = users;
+            garbageCB.DisplayMember = "Name";
+            garbageCB.ValueMember = "UserID";
         }
         protected override void OnPaint(PaintEventArgs e)
         {
@@ -43,7 +50,7 @@ namespace General_Layout
 
         private void dateTimePicker1_ValueChanged(object sender, EventArgs e)
         {
-
+        
         }
 
         private void lblGarbage_Click(object sender, EventArgs e)
@@ -53,12 +60,25 @@ namespace General_Layout
 
         private void btnCancel_Click(object sender, EventArgs e)
         {
-
+            this.Close();
         }
 
         private void btnSubmit_Click(object sender, EventArgs e)
         {
+            DateTime selectedDate = GarbageDatePicker.Value.Date;
+            User selectedUser = garbageCB.SelectedItem as User;
+            string description = textBox1.Text;
 
+            if (string.IsNullOrWhiteSpace(description) || selectedUser == null)
+            {
+                MessageBox.Show("Please write a description and select a user!");
+                return;
+            }
+
+            var task = new Task(1, "    Garbage", description, selectedDate, null, 0, false, selectedUser);
+            MessageBox.Show($"The task for {selectedUser.Name} added successfully!");
+            taskManager.AddTask(task);
+            this.Close();
         }
 
         private void textBox1_TextChanged(object sender, EventArgs e)

@@ -28,23 +28,22 @@
         /// </summary>
         private void InitializeComponent()
         {
-            Calendar = new MonthCalendar();
+            generalCalendar = new MonthCalendar();
             label1 = new Label();
             SuspendLayout();
             // 
-            // Calendar
+            // generalCalendar
             // 
-            Calendar.BackColor = Color.Indigo;
-            Calendar.CalendarDimensions = new Size(2, 2);
-            Calendar.ForeColor = Color.LightCoral;
-            Calendar.Location = new Point(158, 85);
-            Calendar.Margin = new Padding(7);
-            Calendar.Name = "Calendar";
-            Calendar.RightToLeft = RightToLeft.No;
-            Calendar.TabIndex = 0;
-            Calendar.TitleBackColor = SystemColors.ActiveBorder;
-            Calendar.TrailingForeColor = Color.LightCoral;
-            Calendar.DateChanged += Calendar_DateChanged;
+            generalCalendar.BackColor = Color.Indigo;
+            generalCalendar.CalendarDimensions = new Size(2, 2);
+            generalCalendar.ForeColor = Color.LightCoral;
+            generalCalendar.Location = new Point(198, 106);
+            generalCalendar.Name = "generalCalendar";
+            generalCalendar.RightToLeft = RightToLeft.No;
+            generalCalendar.TabIndex = 0;
+            generalCalendar.TitleBackColor = SystemColors.ActiveBorder;
+            generalCalendar.TrailingForeColor = Color.LightCoral;
+            //generalCalendar.DateChanged += Calendar_DateChanged;
             // 
             // label1
             // 
@@ -52,19 +51,20 @@
             label1.BackColor = Color.Transparent;
             label1.Font = new Font("Snap ITC", 14F);
             label1.ForeColor = Color.Snow;
-            label1.Location = new Point(319, 47);
+            label1.Location = new Point(399, 59);
+            label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
-            label1.Size = new Size(221, 31);
+            label1.Size = new Size(256, 36);
             label1.TabIndex = 1;
             label1.Text = "Date for Tasks";
             // 
             // CalendarForm
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(864, 559);
+            ClientSize = new Size(1080, 699);
             Controls.Add(label1);
-            Controls.Add(Calendar);
+            Controls.Add(generalCalendar);
             Margin = new Padding(2);
             Name = "CalendarForm";
             Text = "CalendarForm";
@@ -74,7 +74,7 @@
 
         #endregion
 
-        private MonthCalendar Calendar;
+        private MonthCalendar generalCalendar;
         private Label label1;
     }
 }

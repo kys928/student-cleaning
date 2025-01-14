@@ -1,20 +1,20 @@
 {
   "version": 2,
-  "dgSpecHash": "lvBfdLdLXfyUjErr81gKkm0w0tEnNPkQ8XsSZAvicHKK6kQdYKPdMNp6weWYth8DPHP/X/DLLYB76E3ym3gugA==",
+  "dgSpecHash": "2JZS5BoTj7Y=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Marco\\student-cleaning\\General Layout.csproj",
+  "projectFilePath": "C:\\Users\\ARENAWATER\\student-cleaning\\General Layout.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\Marco\\.nuget\\packages\\microsoft.winforms.designer.sdk\\1.6.0\\microsoft.winforms.designer.sdk.1.6.0.nupkg.sha512",
-    "C:\\Users\\Marco\\.nuget\\packages\\syncfusion.core.winforms\\27.2.5\\syncfusion.core.winforms.27.2.5.nupkg.sha512",
-    "C:\\Users\\Marco\\.nuget\\packages\\syncfusion.licensing\\27.2.5\\syncfusion.licensing.27.2.5.nupkg.sha512",
-    "C:\\Users\\Marco\\.nuget\\packages\\syncfusion.shared.base\\27.2.5\\syncfusion.shared.base.27.2.5.nupkg.sha512",
-    "C:\\Users\\Marco\\.nuget\\packages\\system.codedom\\4.6.0\\system.codedom.4.6.0.nupkg.sha512",
-    "C:\\Users\\Marco\\.nuget\\packages\\system.composition\\6.0.0\\system.composition.6.0.0.nupkg.sha512",
-    "C:\\Users\\Marco\\.nuget\\packages\\system.composition.attributedmodel\\6.0.0\\system.composition.attributedmodel.6.0.0.nupkg.sha512",
-    "C:\\Users\\Marco\\.nuget\\packages\\system.composition.convention\\6.0.0\\system.composition.convention.6.0.0.nupkg.sha512",
-    "C:\\Users\\Marco\\.nuget\\packages\\system.composition.hosting\\6.0.0\\system.composition.hosting.6.0.0.nupkg.sha512",
-    "C:\\Users\\Marco\\.nuget\\packages\\system.composition.runtime\\6.0.0\\system.composition.runtime.6.0.0.nupkg.sha512",
-    "C:\\Users\\Marco\\.nuget\\packages\\system.composition.typedparts\\6.0.0\\system.composition.typedparts.6.0.0.nupkg.sha512"
+    "C:\\Users\\ARENAWATER\\.nuget\\packages\\microsoft.winforms.designer.sdk\\1.6.0\\microsoft.winforms.designer.sdk.1.6.0.nupkg.sha512",
+    "C:\\Users\\ARENAWATER\\.nuget\\packages\\syncfusion.core.winforms\\27.2.5\\syncfusion.core.winforms.27.2.5.nupkg.sha512",
+    "C:\\Users\\ARENAWATER\\.nuget\\packages\\syncfusion.licensing\\27.2.5\\syncfusion.licensing.27.2.5.nupkg.sha512",
+    "C:\\Users\\ARENAWATER\\.nuget\\packages\\syncfusion.shared.base\\27.2.5\\syncfusion.shared.base.27.2.5.nupkg.sha512",
+    "C:\\Users\\ARENAWATER\\.nuget\\packages\\system.codedom\\4.6.0\\system.codedom.4.6.0.nupkg.sha512",
+    "C:\\Users\\ARENAWATER\\.nuget\\packages\\system.composition\\6.0.0\\system.composition.6.0.0.nupkg.sha512",
+    "C:\\Users\\ARENAWATER\\.nuget\\packages\\system.composition.attributedmodel\\6.0.0\\system.composition.attributedmodel.6.0.0.nupkg.sha512",
+    "C:\\Users\\ARENAWATER\\.nuget\\packages\\system.composition.convention\\6.0.0\\system.composition.convention.6.0.0.nupkg.sha512",
+    "C:\\Users\\ARENAWATER\\.nuget\\packages\\system.composition.hosting\\6.0.0\\system.composition.hosting.6.0.0.nupkg.sha512",
+    "C:\\Users\\ARENAWATER\\.nuget\\packages\\system.composition.runtime\\6.0.0\\system.composition.runtime.6.0.0.nupkg.sha512",
+    "C:\\Users\\ARENAWATER\\.nuget\\packages\\system.composition.typedparts\\6.0.0\\system.composition.typedparts.6.0.0.nupkg.sha512"
   ],
   "logs": []
 }
