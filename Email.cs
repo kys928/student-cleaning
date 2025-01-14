@@ -5,6 +5,7 @@ namespace General_Layout
 {
     public class Email
     {
+
         public void SendVerificationEmail(string recipientEmail)
         {
             try
@@ -24,21 +25,57 @@ namespace General_Layout
 <html lang='en'>
 <head>
     <meta charset='UTF-8'>
-    <meta name ='viewport' content='width=device-width, initial-scale=1.0'>
-    <title>Student Login</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>Verification</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #000080, #800080);
+            color: white;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .message-container {
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+            width: 350px;
+        }
+
+        .message-container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .message-text {
+            text-align: center;
+            font-size: 16px;
+        }
+
+        .error-message {
+            color: red;
+            font-size: 14px;
+            text-align: center;
+        }
+
+    </style>
 </head>
-<body style='font-family: Arial, sans-serif; background-color: #000080; color: white; margin: 0; padding: 0; height: 100vh; display: flex; justify-content: center; align-items: center;'>
-    <div style='background-color: rgba(0, 0, 0, 0.7); padding: 20px; border-radius: 10px; box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5); width: 350px;'>
-        <h2 style='text-align: center; margin-bottom: 20px;'>Student Login</h2>
-        <form id='loginForm' action='submit-login' method='POST'>
-            <input type='text' id='studentId' name='studentId' style='width: 100%; padding: 10px; margin: 10px 0; border: 2px solid #ffffff; border-radius: 5px; background-color: transparent; color: white; font-size: 16px;'placeholder='Student ID' required><br>
-            <input type='password' id='password' name='password' style='width: 100%; padding: 10px; margin: 10px 0; border: 2px solid #ffffff; border-radius: 5px; background-color: transparent; color: white; font-size: 16px;' placeholder='Password' required><br>
-            <button type='submit' style='width: 100%; padding: 10px; background-color: #0000ff; border: none; border-radius: 5px; color: white; font-size: 16px; cursor: pointer; transition: background 0.3s ease;'>Login</button>
-        </form>
-        <p id ='error-message' style='color: red; font-size: 14px; text-align: center;'></p>
+<body>
+    <div class='message-container'>
+        <h2>Verification Successful</h2>
+        <p class='message-text'>
+            You have been verified. If you did not request this verification, you can ignore this email.
+        </p>
     </div>
 </body>
-</html>",
+</html>
+",
 
                     IsBodyHtml = true,
                 };
@@ -48,6 +85,23 @@ namespace General_Layout
             catch (Exception ex)
             {
                 MessageBox.Show($"Error sending email: {ex.Message}");
+            }
+        }
+
+        public void SendNotification(string email, string subject, string body)
+        {
+            using (System.Net.Mail.SmtpClient client = new System.Net.Mail.SmtpClient("smtp.example.com"))
+            {
+                client.UseDefaultCredentials = false;
+                client.Credentials = new System.Net.NetworkCredential("your-email@example.com", "your-password");
+
+                System.Net.Mail.MailMessage mailMessage = new System.Net.Mail.MailMessage();
+                mailMessage.From = new System.Net.Mail.MailAddress("your-email@example.com");
+                mailMessage.To.Add(email);
+                mailMessage.Subject = subject;
+                mailMessage.Body = body;
+
+                client.Send(mailMessage);
             }
         }
     }

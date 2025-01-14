@@ -14,11 +14,14 @@ namespace General_Layout
         private UserCredential credential;
         private string initials;
         private bool loggedin = false;
+        private List<string> verifiedEmails;
+
 
         public GoogleAuth(string clientId, string clientSecret)
         {
             this.clientId = clientId;
             this.clientSecret = clientSecret;
+            verifiedEmails = new List<string>();
 
         }
 
@@ -63,6 +66,7 @@ namespace General_Layout
                 var profileRequest = oauthService.People.Get("people/me");
                 profileRequest.PersonFields = "names";
                 var profile = await profileRequest.ExecuteAsync();
+
                 if (profile.Names != null)
                 {
                     string fullName = profile.Names[0].DisplayName;
@@ -88,6 +92,7 @@ namespace General_Layout
                     var dataStore = new FileDataStore("GoogleSignInApp.Credentials");
                     await dataStore.ClearAsync();
                     credential = null;
+                    loggedin = false;
                 }
                 else
                 {
@@ -109,9 +114,46 @@ namespace General_Layout
 
         }
 
+        public List<string> GetVerifiedEmails()
+        {
+            return verifiedEmails;
+        }
+
+        public void ClearVerifiedEmails()
+        {
+            verifiedEmails = new List<string>();
+        }
+
         public bool Logged()
         {
             return loggedin;
+        }
+
+        public async Task<string> GetName()
+        {
+            try
+            {
+                var oauthService = new PeopleServiceService(new BaseClientService.Initializer()
+                {
+                    HttpClientInitializer = credential,
+                    ApplicationName = "GoogleSignInApp",
+                });
+                var profileRequest = oauthService.People.Get("people/me");
+                profileRequest.PersonFields = "names";
+                var profile = await profileRequest.ExecuteAsync();
+                if (profile.Names != null)
+                {
+                    string fullName = profile.Names[0].DisplayName;
+                    string[] nameParts = fullName.Split(' ');
+                    return nameParts[0];
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error: {ex}");
+
+            }
+            return "";
         }
 
         public async Task<string> GetEmail()
@@ -134,7 +176,9 @@ namespace General_Layout
 
                 if (profile.EmailAddresses != null && profile.EmailAddresses.Count > 0)
                 {
-                    return profile.EmailAddresses[0].Value;
+                    var emailAddresses = profile.EmailAddresses[0].Value;
+
+                    return emailAddresses;
                 }
 
                 return null;

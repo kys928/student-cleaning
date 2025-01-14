@@ -1,6 +1,7 @@
 using Google.Apis.Auth.OAuth2;
 using Syncfusion.WinForms.Controls;
 using System.Drawing.Drawing2D;
+using System.IO;
 
 namespace General_Layout
 {
@@ -21,6 +22,12 @@ namespace General_Layout
         private string clientSecret = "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";
         private OpenFileDialog openFileDialog;
         private Email email = new Email();
+        private LocalServer localServer;
+        private Vote vote = new Vote();
+        private bool uploaded = false;
+        private string uploadedImagePath = "C:/Users/adm/Desktop/VerificationImage.png";
+        private bool pictureVerificationClicked = false;
+
 
 
 
@@ -32,14 +39,10 @@ namespace General_Layout
         {
             InitializeComponent();
             InitializeGradientButton();
+            LoadProfilePicture();
+            localServer = new LocalServer();
+            localServer.StartServer();
             googleAuth = new GoogleAuth(clientId, clientSecret);
-            //DisplayUserInitials(googleAuth.GetInitials());
-            openFileDialog = new OpenFileDialog
-            {
-                Title = "Select Profile Picture",
-                Filter = "Image Files|*.jpg;*.jpeg;*.png;*.gif|All files|*.*",
-                Multiselect = false
-            };
         }
 
         Panel backgroundPanel = new Panel
@@ -153,7 +156,7 @@ namespace General_Layout
             acceptButton = new SfButton
             {
                 Text = "Accept",
-                Location = new Point(1200, 1100),
+                Location = new Point(1000, 900),
                 Size = new Size(200, 60),
             };
 
@@ -219,24 +222,50 @@ namespace General_Layout
 
                 string initials = googleAuth.GetInitials();
                 DisplayUserInitials(initials);
+
+                List<string> verifiedEmail = googleAuth.GetVerifiedEmails();
                 string eMale = await googleAuth.GetEmail();
-                email.SendVerificationEmail(eMale);
-                MessageBox.Show($"Email sent to {eMale}");
+                if (eMale != null && !verifiedEmail.Contains(eMale))
+                {
+
+                    email.SendVerificationEmail(eMale);
+                    MessageBox.Show($"Email sent to {eMale}");
+                    verifiedEmail.Add(eMale);
+
+                }
+                string uploadedImagePath = GetUploadedImage();
+                if (!string.IsNullOrEmpty(uploadedImagePath))
+                {
+                    ReplacePictureBoxImage(uploadedImagePath);
+                }
+                else
+                {
+                    DisplayVerificationImage();
+                }
             }
             else
             {
                 MessageBox.Show("Sign-in failed.");
             }
 
-
-
         }
+        private string GetUploadedImage()
+        {
+            return uploadedImagePath;
+        }
+
 
         private void btnSignOut_Click(object sender, EventArgs e)
         {
-
             googleAuth.SignOut();
             RemoveProfilePicture();
+
+            if (pictureVerification.Image != null)
+            {
+                pictureVerification.Image.Dispose(); // Free the resource used by the image
+                pictureVerification.Image = null;
+            }
+
         }
 
         private void RemoveProfilePicture()
@@ -252,9 +281,70 @@ namespace General_Layout
             }
         }
 
+        private void ReplacePictureBoxImage(string imagePath)
+        {
+            foreach (Control control in this.Controls)
+            {
+                if (control is PictureBox && control.Name == "pictureVerification")
+                {
+                    PictureBox pictureVerification = (PictureBox)control;
+                    pictureVerification.Image = Image.FromFile(imagePath);
+                    break;
+                }
+            }
+        }
+        private void ReturnPictureVerification()
+        {
+            foreach (Control control in this.Controls)
+            {
+                if (control is PictureBox && control.Name == "pictureVerification")
+                {
+                    PictureBox pictureVerification = (PictureBox)control;
+                    pictureVerification.Image = Image.FromFile(uploadedImagePath);
+                }
+            }
+        }
+
+        private void RemoveVerificationImage()
+        {
+            foreach (Control control in this.Controls)
+            {
+                if (control is PictureBox && control.Name == "pictureVerification")
+                {
+                    this.Controls.Remove(control);
+                    control.Dispose();
+                    break;
+                }
+            }
+        }
+
+        private void LoadProfilePicture()
+        {
+            string loadPath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "C:/Users/adm/Pictures/Pictures for Verification");
+
+            if (File.Exists(loadPath))
+            {
+                pictureVerification.Image = Image.FromFile(loadPath);
+            }
+        }
 
 
-        public void DisplayUserInitials(string initials)
+
+        private void DisplayVerificationImage()
+        {
+            PictureBox pictureVerification = new PictureBox
+            {
+                Name = "pictureVerification",
+                Size = new Size(200, 200),
+                Location = new Point(1141, 632),
+                BorderStyle = BorderStyle.FixedSingle,
+                Image = Image.FromFile("C:/Users/adm/Desktop/VerificationImage.png"),
+                SizeMode = PictureBoxSizeMode.StretchImage
+            };
+            this.Controls.Add(pictureVerification);
+        }
+
+        private void DisplayUserInitials(string initials)
         {
 
             PictureBox userPictureBox = new PictureBox
@@ -389,7 +479,7 @@ namespace General_Layout
             }
         }
 
-        private void AcceptButton_Paint(object? sender, PaintEventArgs e)
+        private void AcceptButton_Paint(object sender, PaintEventArgs e)
         {
             Color startColor = Color.LimeGreen;
             Color endColor = Color.Green;
@@ -405,7 +495,7 @@ namespace General_Layout
             }
         }
 
-        private void DeclineButton_Paint(object? sender, PaintEventArgs e)
+        private void DeclineButton_Paint(object sender, PaintEventArgs e)
         {
             Color startColor = Color.IndianRed;
             Color endColor = Color.LightCoral;
@@ -493,17 +583,104 @@ namespace General_Layout
 
         private void pictureVerification_Click(object sender, EventArgs e)
         {
+            if (googleAuth.Logged())
+            {
 
+                OpenFileDialog openFileDialog = new OpenFileDialog();
+                openFileDialog.Title = "File Verification";
+                openFileDialog.Filter = "Image Files|*.jpg;*.jpeg;*.png;*.bmp;*.gif";
+                if (openFileDialog.ShowDialog() == DialogResult.OK)
+                {
+                    string filePath = openFileDialog.FileName;
+                    saveProfilePicture(filePath);
+
+
+                    pictureVerification.Image = Image.FromFile(uploadedImagePath);
+                    uploaded = true;
+                    pictureVerificationClicked = true;
+                }
+
+            }
+            else
+            {
+
+                MessageBox.Show("You have to be logged in to post pictures");
+                return;
+            }
+        }
+        private void saveProfilePicture(string filePath)
+        {
+            string folderPath = "C:/Users/adm/Pictures/Pictures for Verification";
+
+            if (!Directory.Exists(folderPath))
+            {
+                Directory.CreateDirectory(folderPath);
+            }
+
+            string fileName = Path.GetFileName(filePath);
+            uploadedImagePath = Path.Combine(folderPath, fileName);
+            File.Copy(filePath, uploadedImagePath, overwrite: true);
+
+            var votes = vote.LoadVotes();
+            votes.Add(new Vote { Name = fileName, Accepted = false, Uploader = googleAuth.GetName().ToString() });
+            vote.SaveVotes(votes);
         }
 
-        private void DeclineButton_Click(object sender, EventArgs e)
+        private async void DeclineButton_Click(object sender, EventArgs e)
         {
+            if (uploaded)
+            {
+                var imageName = await googleAuth.GetName();
+                var votes = vote.LoadVotes();
 
+                if (!vote.ImageHasBeenVoted(imageName))
+                {
+                    votes.Add(new Vote { Name = imageName, Accepted = false });
+                    vote.SaveVotes(votes);
+                    MessageBox.Show($"Thank you for voting!");
+                }
+                else
+                {
+                    MessageBox.Show("This image has already been voted on.");
+                }
+            }
+            else
+            {
+                MessageBox.Show("No image has been uploaded for verification.");
+            }
         }
 
-        private void AcceptButton_Click(object sender, EventArgs e)
+        private async void AcceptButton_Click(object sender, EventArgs e)
         {
+            if (uploaded)
+            {
+                var imageName = await googleAuth.GetName();
+                var votes = vote.LoadVotes();
 
+                if (!vote.ImageHasBeenVoted(imageName))
+                {
+                    if (pictureVerificationClicked)
+                    {
+                        votes.Add(new Vote { Name = imageName, Accepted = true, Uploader = imageName });
+                        vote.SaveVotes(votes);
+                        MessageBox.Show("Thank you for voting!");
+                    }
+                    else
+                    {
+                        votes.Add(new Vote { Name = imageName, Accepted = true, Uploader = null });
+                        vote.SaveVotes(votes);
+                        MessageBox.Show("Thank you for voting!");
+                    }
+                }
+                else
+                {
+                    MessageBox.Show("This image has already been voted on.");
+                }
+            }
+            else
+            {
+                MessageBox.Show("No image has been uploaded for verification.");
+            }
         }
 
         private void ComplaintButton_Click(object sender, EventArgs e)
@@ -512,16 +689,13 @@ namespace General_Layout
             complaintForm.ShowDialog();
         }
 
-        private void pictureUser_Click(object sender, EventArgs e)
-        {
-            UserAccountForm userAccountForm = new UserAccountForm();
-            userAccountForm.ShowDialog();
-        }
+
 
         private void Form1_Load(object sender, EventArgs e)
         {
             this.WindowState = FormWindowState.Maximized;
-            this.FormBorderStyle = FormBorderStyle.None;
+            //this.FormBorderStyle = FormBorderStyle.None;
+            LoadProfilePicture();
         }
     }
 }
