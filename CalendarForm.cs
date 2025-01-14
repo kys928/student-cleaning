@@ -33,9 +33,6 @@ namespace General_Layout
             }
         }
 
-        private void Calendar_DateChanged(object sender, DateRangeEventArgs e)
-        {
-
         }
     }
 }
