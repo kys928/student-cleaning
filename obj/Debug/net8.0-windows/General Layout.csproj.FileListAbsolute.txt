@@ -86,102 +86,6 @@ C:\Users\adm\source\repos\General Layout\bin\Debug\net8.0-windows\ru\System.Serv
 C:\Users\adm\source\repos\General Layout\bin\Debug\net8.0-windows\tr\System.ServiceModel.Primitives.resources.dll
 C:\Users\adm\source\repos\General Layout\bin\Debug\net8.0-windows\zh-Hans\System.ServiceModel.Primitives.resources.dll
 C:\Users\adm\source\repos\General Layout\bin\Debug\net8.0-windows\zh-Hant\System.ServiceModel.Primitives.resources.dll
-<<<<<<< HEAD
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\General Layout.exe
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\General Layout.deps.json
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\General Layout.runtimeconfig.json
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\General Layout.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\General Layout.pdb
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.Data.v24.1.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.Data.Desktop.v24.1.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.Drawing.v24.1.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.Office.v24.1.Core.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.Pdf.v24.1.Core.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.Pdf.v24.1.Drawing.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.PivotGrid.v24.1.Core.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.Printing.v24.1.Core.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.RichEdit.v24.1.Core.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.RichEdit.v24.1.Export.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.Sparkline.v24.1.Core.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.Utils.v24.1.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.XtraNavBar.v24.1.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.XtraWizard.v24.1.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.XtraGrid.v24.1.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.XtraBars.v24.1.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.XtraEditors.v24.1.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.XtraLayout.v24.1.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.XtraPivotGrid.v24.1.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.XtraPrinting.v24.1.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.XtraTreeList.v24.1.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.XtraVerticalGrid.v24.1.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Extensions.ObjectPool.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Syncfusion.Core.WinForms.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Syncfusion.Licensing.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Syncfusion.Shared.Base.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\System.Composition.Convention.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\System.ServiceModel.Http.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\System.ServiceModel.Primitives.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\cs\System.ServiceModel.Http.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\de\System.ServiceModel.Http.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\es\System.ServiceModel.Http.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\fr\System.ServiceModel.Http.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\it\System.ServiceModel.Http.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\ja\System.ServiceModel.Http.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\ko\System.ServiceModel.Http.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\pl\System.ServiceModel.Http.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\pt-BR\System.ServiceModel.Http.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\ru\System.ServiceModel.Http.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\tr\System.ServiceModel.Http.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\zh-Hans\System.ServiceModel.Http.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\zh-Hant\System.ServiceModel.Http.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\cs\System.ServiceModel.Primitives.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\de\System.ServiceModel.Primitives.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\es\System.ServiceModel.Primitives.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\fr\System.ServiceModel.Primitives.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\it\System.ServiceModel.Primitives.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\ja\System.ServiceModel.Primitives.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\ko\System.ServiceModel.Primitives.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\pl\System.ServiceModel.Primitives.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\pt-BR\System.ServiceModel.Primitives.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\ru\System.ServiceModel.Primitives.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\tr\System.ServiceModel.Primitives.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\zh-Hans\System.ServiceModel.Primitives.resources.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\zh-Hant\System.ServiceModel.Primitives.resources.dll
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General Layout.csproj.AssemblyReference.cache
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.CalendarForm.resources
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.CleaningForm.resources
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.ComplaintForm.resources
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.Form1.resources
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.GarbageForm.resources
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.GroceriesForm.resources
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.LoginForm.resources
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.MoneyJarForm.resources
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.PartyForm.resources
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.PasswordForm.resources
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.Properties.Resources.resources
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.UserAccountForm.resources
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General Layout.csproj.GenerateResource.cache
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General Layout.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General Layout.AssemblyInfoInputs.cache
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General Layout.AssemblyInfo.cs
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General Layout.csproj.CoreCompileInputs.cache
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General .9ACB7EE3.Up2Date
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General Layout.dll
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\refint\General Layout.dll
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General Layout.pdb
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General Layout.genruntimeconfig.cache
-C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\ref\General Layout.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Google.Apis.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Google.Apis.Auth.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Google.Apis.Core.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\System.Management.dll
-C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\runtimes\win\lib\net7.0\System.Management.dll
-=======
 C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General Layout.dll
 C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\refint\General Layout.dll
 C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General Layout.pdb
@@ -219,7 +123,6 @@ C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General Layout.csproj.C
 C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General .9ACB7EE3.Up2Date
 C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\General Layout.genruntimeconfig.cache
 C:\Users\Marco\student-cleaning\obj\Debug\net8.0-windows\ref\General Layout.dll
->>>>>>> 23c8d0b852a6b993a49884a6918bc7d087386860
 C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Azure.Core.dll
 C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Azure.Identity.dll
 C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Google.Apis.PeopleService.v1.dll
@@ -316,3 +219,97 @@ C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Extensions.Prim
 C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Extensions.WebEncoders.dll
 C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Net.Http.Headers.dll
 C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Newtonsoft.Json.Bson.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\General Layout.exe
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\General Layout.deps.json
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\General Layout.runtimeconfig.json
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\General Layout.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\General Layout.pdb
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.Data.v24.1.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.Data.Desktop.v24.1.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.Drawing.v24.1.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.Office.v24.1.Core.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.Pdf.v24.1.Core.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.Pdf.v24.1.Drawing.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.PivotGrid.v24.1.Core.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.Printing.v24.1.Core.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.RichEdit.v24.1.Core.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.RichEdit.v24.1.Export.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.Sparkline.v24.1.Core.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.Utils.v24.1.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.XtraNavBar.v24.1.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.XtraWizard.v24.1.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.XtraGrid.v24.1.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.XtraBars.v24.1.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.XtraEditors.v24.1.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.XtraLayout.v24.1.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.XtraPivotGrid.v24.1.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.XtraPrinting.v24.1.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.XtraTreeList.v24.1.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\DevExpress.XtraVerticalGrid.v24.1.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Google.Apis.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Google.Apis.Auth.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Google.Apis.Core.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Microsoft.Extensions.ObjectPool.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Syncfusion.Core.WinForms.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Syncfusion.Licensing.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\Syncfusion.Shared.Base.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\System.Management.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\System.ServiceModel.Http.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\System.ServiceModel.Primitives.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\cs\System.ServiceModel.Http.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\de\System.ServiceModel.Http.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\es\System.ServiceModel.Http.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\fr\System.ServiceModel.Http.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\it\System.ServiceModel.Http.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\ja\System.ServiceModel.Http.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\ko\System.ServiceModel.Http.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\pl\System.ServiceModel.Http.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\pt-BR\System.ServiceModel.Http.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\ru\System.ServiceModel.Http.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\tr\System.ServiceModel.Http.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\zh-Hans\System.ServiceModel.Http.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\zh-Hant\System.ServiceModel.Http.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\cs\System.ServiceModel.Primitives.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\de\System.ServiceModel.Primitives.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\es\System.ServiceModel.Primitives.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\fr\System.ServiceModel.Primitives.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\it\System.ServiceModel.Primitives.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\ja\System.ServiceModel.Primitives.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\ko\System.ServiceModel.Primitives.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\pl\System.ServiceModel.Primitives.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\pt-BR\System.ServiceModel.Primitives.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\ru\System.ServiceModel.Primitives.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\tr\System.ServiceModel.Primitives.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\zh-Hans\System.ServiceModel.Primitives.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\zh-Hant\System.ServiceModel.Primitives.resources.dll
+C:\Users\adm\student-cleaning\bin\Debug\net8.0-windows\runtimes\win\lib\net7.0\System.Management.dll
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General Layout.csproj.AssemblyReference.cache
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.CalendarForm.resources
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.CleaningForm.resources
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.ComplaintForm.resources
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.Form1.resources
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.GarbageForm.resources
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.GroceriesForm.resources
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.LoginForm.resources
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.MoneyJarForm.resources
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.PartyForm.resources
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.PasswordForm.resources
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.Properties.Resources.resources
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General_Layout.UserAccountForm.resources
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General Layout.csproj.GenerateResource.cache
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General Layout.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General Layout.AssemblyInfoInputs.cache
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General Layout.AssemblyInfo.cs
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General Layout.csproj.CoreCompileInputs.cache
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General .9ACB7EE3.Up2Date
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General Layout.dll
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\refint\General Layout.dll
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General Layout.pdb
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\General Layout.genruntimeconfig.cache
+C:\Users\adm\student-cleaning\obj\Debug\net8.0-windows\ref\General Layout.dll
